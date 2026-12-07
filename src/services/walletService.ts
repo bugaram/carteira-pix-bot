@@ -200,7 +200,7 @@ export async function getHistory(userId: string, limit = 20): Promise<Transactio
   }
 }
 
-export async function generatePix(userId: string, amountCents: number, feeToCustomer = false, customerEmail?: string, description = "Deposito AetherPay"): Promise<{ paymentId: string; brCode: string; qrCodeUrl: string | null; amountCents: number; feeCents: number; netCents: number; expiresAt: Date; error?: string }> {
+export async function generatePix(userId: string, amountCents: number, feeToCustomer = false, customerEmail?: string, description = "Deposito Carteira Pix Bot"): Promise<{ paymentId: string; brCode: string; qrCodeUrl: string | null; amountCents: number; feeCents: number; netCents: number; expiresAt: Date; error?: string }> {
   if (!isDBConnected()) return { paymentId: "", brCode: "", qrCodeUrl: null, amountCents, feeCents: 0, netCents: 0, expiresAt: new Date(), error: "Banco indisponivel" };
 
   const provider = getProvider();
@@ -276,7 +276,7 @@ export async function sendPix(userId: string, amountCents: number, pixKey: strin
   if (!provider.isConfigured()) return { ok: false, error: "Provedor Pix nao configurado" };
   if (amountCents < provider.minAmountCents) return { ok: false, error: "Valor abaixo do minimo do provedor" };
   const operationId = randomUUID();
-  const withdrawalDescription = description || "Saque AetherPay";
+  const withdrawalDescription = description || "Saque Carteira Pix Bot";
   const start = Date.now();
   try {
     await withDBTransaction(async (session) => {

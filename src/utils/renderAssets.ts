@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
-export const FONT_FAMILY = "AetherPay Inter";
+export const FONT_FAMILY = "Carteira Pix Inter";
 
 const rootDirectory = path.resolve(__dirname, "../..");
 const publicDirectory = path.join(rootDirectory, "public");

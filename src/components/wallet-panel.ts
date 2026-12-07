@@ -56,11 +56,11 @@ export function noWalletScreen(): { components: ContainerBuilder[]; flags: numbe
   c.addSectionComponents((s) =>
     s
       .addTextDisplayComponents(
-        txt(`## ${e("aether_wallet", "💳")} Sua carteira AetherPay`),
+        txt(`## ${e("aether_wallet", "💳")} Sua carteira Pix`),
         txt(`-# Receba Pix no Discord sem expor sua chave pessoal.`),
-        txt(`Carteira segura • pagamentos protegidos pela AetherPay`)
+        txt(`Carteira segura • pagamentos protegidos pelo Carteira Pix Bot`)
       )
-      .setThumbnailAccessory((t) => t.setURL(THUMB_URL).setDescription("AetherPay carteira"))
+      .setThumbnailAccessory((t) => t.setURL(THUMB_URL).setDescription("Carteira Pix Bot"))
   );
 
   c.addSeparatorComponents(sep());
@@ -68,7 +68,7 @@ export function noWalletScreen(): { components: ContainerBuilder[]; flags: numbe
   c.addTextDisplayComponents(
     txt(`## Como funciona`),
     txt(`${e("aether_pix", "🔷")} **Sua chave fica privada** — usamos só para enviar seus saques. Ela **não aparece no chat** e **não é entregue a quem paga**.`),
-    txt(`${e("aether_bank", "🏦")} **Cobrança pela AetherPay** — você gera um Pix, a pessoa paga e o valor cai na sua carteira.`),
+    txt(`${e("aether_bank", "🏦")} **Cobrança pelo Carteira Pix Bot** — você gera um Pix, a pessoa paga e o valor cai na sua carteira.`),
     txt(`${e("aether_saque", "💸")} **Saque quando quiser** — disponível 24h para sua chave cadastrada.`)
   );
 
@@ -101,10 +101,10 @@ export function mainScreen(wallet: WalletState): { components: ContainerBuilder[
   c.addSectionComponents((s) =>
     s
       .addTextDisplayComponents(
-        txt(`## ${e("aether_wallet", EMOJIS.wallet)} Sua carteira AetherPay`),
+        txt(`## ${e("aether_wallet", EMOJIS.wallet)} Sua carteira Pix`),
         txt(`-#  Carteira verificada • Pix protegido`),
       )
-      .setThumbnailAccessory((t) => t.setURL(THUMB_URL).setDescription("AetherPay"))
+      .setThumbnailAccessory((t) => t.setURL(THUMB_URL).setDescription("Carteira Pix Bot"))
   );
   c.addTextDisplayComponents(txt(`-# Use o menu abaixo para gerar, enviar ou sacar.`));
 
@@ -145,7 +145,7 @@ export function mainScreen(wallet: WalletState): { components: ContainerBuilder[
 }
 
 export function createWalletModal(): ModalBuilder {
-  const modal = new ModalBuilder().setCustomId("wallet:create_modal").setTitle("Criar carteira AetherPay");
+  const modal = new ModalBuilder().setCustomId("wallet:create_modal").setTitle("Criar carteira Pix");
 
 
   const typeLabel = new LabelBuilder()

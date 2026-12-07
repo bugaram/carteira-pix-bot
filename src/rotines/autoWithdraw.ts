@@ -30,7 +30,7 @@ async function runAutoWithdraw(): Promise<void> {
       if (!interval || !isDBConnected() || realBalance < minimum) break;
       const amountCents = Math.min(wallet.balanceCents, realBalance);
       if (!Number.isSafeInteger(amountCents) || amountCents < minimum) continue;
-      const result = await sendPix(wallet.userId, amountCents, wallet.pixKey, wallet.pixKeyType, "Saque automatico AetherPay", { automatic: true });
+      const result = await sendPix(wallet.userId, amountCents, wallet.pixKey, wallet.pixKeyType, "Saque automatico Carteira Pix Bot", { automatic: true });
       count++;
       if (result.ok) {
         realBalance -= amountCents;

@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="assets/docs/hero-light.svg">
-    <img src="assets/docs/hero.svg" alt="AetherPay — carteira Pix no Discord" width="900">
+    <img src="assets/docs/hero.svg" alt="Carteira Pix Bot — sua carteira Pix no Discord" width="900">
   </picture>
 </p>
 
-<h1 align="center">AetherPay Bot</h1>
+<h1 align="center">Carteira Pix Bot</h1>
 
 <p align="center">Sua carteira Pix, dentro do Discord.<br>Depósitos com QR Code, saques, extrato e notificações em uma interface privada.</p>
 
@@ -45,7 +45,7 @@ Os painéis usam Components V2 do discord.js e respostas efêmeras. Notificaçõ
 ## Prévias
 
 <p align="center">
-  <img src="previews/recibo.png" alt="Recibo demonstrativo AetherPay com fundo preto, valor em degradê prata e logo Pix branca" width="760">
+  <img src="previews/recibo.png" alt="Recibo demonstrativo do Carteira Pix Bot com fundo preto, valor em degradê prata e logo Pix branca" width="760">
 </p>
 
 <p align="center">

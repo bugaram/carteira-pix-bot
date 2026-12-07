@@ -45,7 +45,7 @@ async function startWebhookServer(): Promise<Server> {
   }));
 
   app.get("/", (_req, res) => {
-    res.json({ status: "ok", name: "AetherPay", provider: provider.name });
+    res.json({ status: "ok", name: "Carteira Pix Bot", provider: provider.name });
   });
 
   app.post(env.webhookPath, async (req: WebhookRequest, res) => {

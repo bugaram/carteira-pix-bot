@@ -7,7 +7,7 @@ import { logger } from "../utils/structuredLogger.js";
 import { metrics } from "../services/metrics.js";
 
 const command: CommandModule = {
-  data: new SlashCommandBuilder().setName("carteira").setDescription("Abre sua carteira Pix AetherPay"),
+  data: new SlashCommandBuilder().setName("carteira").setDescription("Abre sua carteira no Carteira Pix Bot"),
   category: "Economia",
   short: "Carteira",
   details: "Abre o painel da carteira para depositar, sacar, enviar Pix e ver historico.",

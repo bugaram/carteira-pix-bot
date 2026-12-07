@@ -16,7 +16,7 @@ const command: CommandModule = {
     .addNumberOption((o) => o.setName("valor").setDescription("Valor em reais").setRequired(true).setMinValue(1)),
   category: "Economia",
   short: "Pix",
-  details: "Gera uma cobrança Pix para receber na sua carteira AetherPay.",
+  details: "Gera uma cobrança Pix para receber na sua carteira do Carteira Pix Bot.",
   usage: "/pix <valor>",
   async execute(interaction) {
     const start = Date.now();

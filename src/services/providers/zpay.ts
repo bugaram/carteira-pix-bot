@@ -145,11 +145,11 @@ export class ZPayProvider implements PaymentProvider {
     return this.request("createPayment", async () => this.normalizePayment(await client.payments.create({
       amount: input.amountCents / 100,
       idempotencyKey,
-      payerName: input.customer?.name || "Cliente AetherPay",
+      payerName: input.customer?.name || "Cliente Carteira Pix Bot",
       payerEmail: input.customer?.email,
       payerPhone: input.customer?.phone,
       payerDocument: input.customer?.document,
-      description: input.description || "Deposito AetherPay",
+      description: input.description || "Deposito Carteira Pix Bot",
     })), true);
   }
 
@@ -183,7 +183,7 @@ export class ZPayProvider implements PaymentProvider {
         amount: input.amountCents / 100,
         pixKey,
         pixKeyType: types[input.pixKeyType],
-        description: input.description || "Saque AetherPay",
+        description: input.description || "Saque Carteira Pix Bot",
         idempotencyKey,
       });
       return this.normalizeWithdrawal(raw, { pixKey, pixKeyType: input.pixKeyType });

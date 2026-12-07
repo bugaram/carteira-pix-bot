@@ -20,7 +20,7 @@ const initializationController = new AbortController();
 
 async function initialize(): Promise<void> {
   if (shuttingDown || !client.isReady()) return;
-  logger.info(`AetherPay online tag=${client.user.tag} guilds=${client.guilds.cache.size}`);
+  logger.info(`Carteira Pix Bot online tag=${client.user.tag} guilds=${client.guilds.cache.size}`);
   client.user.setPresence({
     activities: [{ name: "Carteira Pix | /carteira", type: ActivityType.Watching }],
     status: "online"
@@ -65,7 +65,7 @@ async function shutdown(exitCode = 0): Promise<void> {
     await client.destroy();
     await disconnectDB();
     if (stopped.some(result => result.status === "rejected")) throw new Error("Falha ao drenar uma rotina durante encerramento");
-    logger.info("AetherPay encerrado");
+    logger.info("Carteira Pix Bot encerrado");
   }).catch((error) => {
     logger.error(`Falha ao encerrar error=${errMsg(error)}`);
     process.exitCode = 1;
@@ -85,7 +85,7 @@ process.once("SIGINT", () => { void shutdown(); });
 process.once("SIGTERM", () => { void shutdown(); });
 
 async function main(): Promise<void> {
-  logger.info("Iniciando AetherPay Bot version=1.0.0");
+  logger.info("Iniciando Carteira Pix Bot version=1.0.0");
   registerAll();
   registerInteractions(client);
   await connectDB();

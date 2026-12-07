@@ -1,5 +1,5 @@
 export const BRAND = {
-  name: "AetherPay",
+  name: "Carteira Pix Bot",
   color: 0x2596be,
   accent: 0x2596be,
   danger: 0xed4245,
