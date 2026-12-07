@@ -1,0 +1,20 @@
+{
+  "demonstration": true,
+  "payload": "00020101021226860014br.gov.bcb.pix2564preview.aetherpay.invalid/cob/00000000-0000-4000-8000-000000000000520400005303986540599.905802BR5915AETHERPAY TESTE6009SAO PAULO62290525DEMONSTRACAOSEMVALOR0016304DEMO",
+  "receiptAmount": "99,90",
+  "qrRenderer": "qrDataURL → generateStyledPixQr",
+  "receiptRenderer": "renderPixReceivedCard",
+  "logo": "public/logo.png",
+  "font": "AetherPay Inter",
+  "style": "rounded",
+  "receiptGradient": [
+    "#ffffff",
+    "#c8cdd4",
+    "#757d88"
+  ],
+  "qrGradient": [
+    "#111318",
+    "#555c66",
+    "#15171b"
+  ]
+}
